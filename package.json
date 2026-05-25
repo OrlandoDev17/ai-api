@@ -1,0 +1,22 @@
+{
+  "name": "ai-api",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run api/index.ts",
+    "dev": "bun --watch run api/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@cerebras/cerebras_cloud_sdk": "^1.64.1",
+    "@google/genai": "^2.6.0",
+    "@openrouter/sdk": "^0.12.35",
+    "groq-sdk": "^1.2.0"
+  }
+}
